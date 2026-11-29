@@ -1,0 +1,2 @@
+Rust: rustc 1.100.1 (20ddd0171 2026-11-25)
+Python: Python 3.15.2

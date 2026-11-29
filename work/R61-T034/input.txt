@@ -1,0 +1,2 @@
+Original worked example: no parameters; main invokes greet() once.
+Boundary and variations: published main bodies invoke greet 0, 2, 3, 4, 5, and 6 times.

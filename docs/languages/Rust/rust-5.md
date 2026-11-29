@@ -60,6 +60,85 @@ fn main() {
 Welcome to Rust!
 ```
 
+### Function-level invariant
+
+This function has no parameters or loop. Its postcondition is therefore about its side effect: **after one completed call to `greet()`, standard output contains exactly one additional line, `Welcome to Rust!`, and the function returns the unit value `()`.** It does not change any caller-owned value. `main` invokes it once, so the complete program prints exactly the one line shown above.
+
+Execution trace:
+
+1. Before the call, `main` has printed no greeting.
+2. `greet()` runs its `println!` statement, appending `Welcome to Rust!\n` to standard output.
+3. The function reaches its closing brace and returns `()`; `main` has made no other output.
+
+The braces delimit the function body, and the empty parentheses mean there are no parameters to pass. Calling `greet()` executes the body; `println!` is the observable side effect. There is no explicit return value.
+
+### Bounded invocation variations
+
+The invariant generalizes to `n` completed calls: standard output contains exactly `n` greeting lines, in order. Each snippet below is a `main` body used with the `greet` definition above. The zero-call case is the boundary: it prints nothing. The other cases test bounded call counts from two through six.
+
+**Boundary: zero calls (expected output: empty).**
+
+```rust
+fn main() {}
+```
+
+**Two calls (expected output: two greeting lines).**
+
+```rust
+fn main() {
+    greet();
+    greet();
+}
+```
+
+**Three calls (expected output: three greeting lines).**
+
+```rust
+fn main() {
+    greet();
+    greet();
+    greet();
+}
+```
+
+**Four calls (expected output: four greeting lines).**
+
+```rust
+fn main() {
+    greet();
+    greet();
+    greet();
+    greet();
+}
+```
+
+**Five calls (expected output: five greeting lines).**
+
+```rust
+fn main() {
+    greet();
+    greet();
+    greet();
+    greet();
+    greet();
+}
+```
+
+**Six calls (expected output: six greeting lines).**
+
+```rust
+fn main() {
+    greet();
+    greet();
+    greet();
+    greet();
+    greet();
+    greet();
+}
+```
+
+For example, after the third invocation the intermediate output is three identical lines; no invocation overwrites the earlier output. This is a side-effecting function: it prints but does not return a greeting string.
+
 ---
 
 # Function Parameters

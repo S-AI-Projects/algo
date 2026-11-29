@@ -1,0 +1,3 @@
+Invariant: after n completed greet() calls, stdout contains exactly n copies of 'Welcome to Rust!\n'.
+The function takes no input, modifies no caller-owned value, and returns unit ().
+Trace after three calls: stdout is 'Welcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\n' (three lines).

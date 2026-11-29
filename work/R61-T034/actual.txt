@@ -1,0 +1,7 @@
+Original program: 'Welcome to Rust!\n'
+boundary (0 calls): ''
+variation (2 calls): 'Welcome to Rust!\nWelcome to Rust!\n'
+variation (3 calls): 'Welcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\n'
+variation (4 calls): 'Welcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\n'
+variation (5 calls): 'Welcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\n'
+variation (6 calls): 'Welcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\nWelcome to Rust!\n'

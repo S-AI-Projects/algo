@@ -1,0 +1,16 @@
+Command: python3 work/R61-T034/check.py --deliberate-failure
+Exit status: 1 (expected non-zero)
+Assertion output: Traceback (most recent call last):
+  File "/Users/surajkumarrao/Desktop/SAI-1/algo/work/R61-T034/check.py", line 123, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/surajkumarrao/Desktop/SAI-1/algo/work/R61-T034/check.py", line 49, in main
+    deliberate_failure()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/Users/surajkumarrao/Desktop/SAI-1/algo/work/R61-T034/check.py", line 44, in deliberate_failure
+    assert_output("deliberate wrong-result check", GREETING, "This is wrong\n")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/surajkumarrao/Desktop/SAI-1/algo/work/R61-T034/check.py", line 37, in assert_output
+    assert actual == expected, (
+           ^^^^^^^^^^^^^^^^^^
+AssertionError: deliberate wrong-result check: expected 'This is wrong\n', got 'Welcome to Rust!\n'
